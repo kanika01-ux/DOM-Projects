@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+        <input id="name" type="text" placeholder="Enter you name">
+        <input id="email" type="text" placeholder="Enter you email">
+        <input id="url" type="url">
+        <button>create</button>
+    </form>
+    <div class="users">
+        <div class="user-card">
+            <div class="img-box">
+                <img src="${elem.image}"
+                alt = "image here"
+                />
+            </div>
+            <div class="text">
+                <h3>Name- ${elem.name}</h3>
+                <p>Email- ${elem.email}</p>
+            </div>
+            <div class="actions">
+                <button id="edit">Edit</button>
+                <button id="delete">Delete</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
